@@ -6,3 +6,13 @@
  * the "shadow" file contains either
     * a) ASCII/utf8 numbers 0-9, representing the number of bytes in the PDF file
     * b) an ASCII/utf8 string starting `FAILED:`, representing that the generation of the PDF from the EAD has previously failed
+
+
+```
+┌─────────────────────────────┐ ┌───────────────┐   ┌───────────────┐     ┌─────────────────────────────┐
+│       EAD URL on voro       │ │               │   │               │     │          PDF on S3          │
+└─────────────────────────────┘ │  figure out   │   │  Create PDF   │     └─────────────────────────────┘
+┌─────────────────────────────┐ │     batch     │   │     files     │     ┌─────────────────────────────┐
+│     "Shadow File" on S3     │ │               │   │               │     │   new "Shadow File" on S3   │
+└─────────────────────────────┘ └───────────────┘   └───────────────┘     └─────────────────────────────┘
+```
