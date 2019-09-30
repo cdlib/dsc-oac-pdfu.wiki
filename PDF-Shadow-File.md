@@ -5,7 +5,7 @@
  * the timestamp of the "shadow" is the timestamp of the file in S3
  * the "shadow" file contains either
     * a) ASCII/utf8 numbers 0-9, representing the number of bytes in the PDF file
-    * b) an ASCII/utf8 string starting `FAILED:`, representing that the generation of the PDF from the EAD has previously failed
+    * b) `NEW` an ASCII/utf8 string starting `FAILED:`, representing that the generation of the PDF from the EAD has previously failed
 
 
 ```
